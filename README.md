@@ -49,7 +49,7 @@ Sou Analista de Infraestrutura com 5 anos em TI corporativa, mais de 3 no setor 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
 | [Portfólio](https://emanuellisboa.github.io/portfolio/) | Trajetória, competências e certificações em Infraestrutura e IAM | HTML, CSS, JS |
-| [Copyflix](https://emanuellisboa.github.io/copyflix/) | Clone de estudo de interface de streaming, com catálogo por perfil em JS modular | HTML, CSS, JavaScript |
+| [Copyflix](https://emanuellisboa.github.io/copyflix/) | Clone de estudo de interface de streaming, com catálogo por perfil em JS modular (em desenvolvimento) | HTML, CSS, JavaScript |
 
 ---
 
