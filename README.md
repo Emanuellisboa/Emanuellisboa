@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou Emanuel Mota 👋</h1>
 
-<h3 align="center">Analista de Infraestrutura · São Paulo, SP · Em transição para Front-end</h3>
+<h3 align="center">Analista de Infraestrutura · IAM e Gestão de Acessos · São Paulo, SP</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/emanuel-lisboa01" target="_blank">
@@ -15,13 +15,12 @@
 
 ## Sobre mim
 
-Sou Analista de Infraestrutura com experiência em ambientes cloud, monitoramento, gestão de acessos e suporte a redes. Atualmente em transição para o desenvolvimento Front-end, construindo projetos práticos para evoluir com HTML, CSS e JavaScript.
+Sou Analista de Infraestrutura com 5 anos em TI corporativa, mais de 3 no setor financeiro e de meios de pagamento (Grupo Bradesco e Sem Parar). Atuo com sustentação de ambientes críticos, monitoramento com Zabbix e Grafana, gestão de identidades e acessos no Microsoft Entra ID e Active Directory e suporte a redes. Formado em Análise e Desenvolvimento de Sistemas, uso este GitHub para projetos de estudo em desenvolvimento web.
 
-- 🏢 **Cargo:** Analista de Infraestrutura — São Paulo, SP
-- 🌱 **Estudando:** HTML, CSS, JavaScript
-- 🎯 **Objetivo:** Migrar para o desenvolvimento Front-end
-- 🔧 **Background:** Azure, Microsoft 365, Linux, Zabbix, Grafana
-- 💬 Me pergunte sobre: infraestrutura, cloud, monitoramento ou front-end
+- 🔧 **Atuação:** sustentação de infraestrutura, monitoramento, gestão de acessos (IAM)
+- ☁️ **Ambiente:** Microsoft Azure, Microsoft 365, Entra ID, Intune, Linux
+- 🌱 **Estudando:** JavaScript e desenvolvimento web
+- 💬 **Me pergunte sobre:** infraestrutura, monitoramento, identidade e acessos
 
 ---
 
@@ -37,7 +36,7 @@ Sou Analista de Infraestrutura com experiência em ambientes cloud, monitorament
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-**Desenvolvimento Front-end (em aprendizado)**
+**Desenvolvimento web (estudos)**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -49,8 +48,8 @@ Sou Analista de Infraestrutura com experiência em ambientes cloud, monitorament
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [Portfólio Pessoal](https://github.com/Emanuellisboa/portfolio) | Meu portfólio com projetos e habilidades | HTML, CSS, JS |
-| [Copyflix](https://github.com/Emanuellisboa/copyflix) | Clone responsivo da interface da Netflix | HTML, CSS |
+| [Portfólio](https://emanuellisboa.github.io/portfolio/) | Trajetória, competências e certificações em Infraestrutura e IAM | HTML, CSS, JS |
+| [Copyflix](https://emanuellisboa.github.io/copyflix/) | Clone de estudo de interface de streaming, com catálogo por perfil em JS modular | HTML, CSS, JavaScript |
 
 ---
 
